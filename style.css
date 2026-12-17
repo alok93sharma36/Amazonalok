@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.navbar {
+    height: 60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.nav-logo { height: 50px; width: 100px; }
+.logo {
+    background-image: url("amazon_logo.png");
+    height: 50px;
+    width: 100%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.border { border: 2px solid transparent; }
+.border:hover { border: 1.5px solid white; }
+.add-first { color: #ccc; font-size: 0.85rem; margin-left: 15px; }
+.add-second { color: white; font-size: 1rem; margin-left: 5px; }
+.add-icon { display: flex; align-items: center; }
+.nav-search {
+    display: flex;
+    width: 620px;
+    height: 40px;
+    border-radius: 5px;
+}
+.search-select {
+    background: #f3f3f3;
+    width: 50px;
+    text-align: center;
+    border: none;
+    border-radius: 5px 0 0 5px;
+}
+.search-input { width: 100%; font-size: 1rem; border: none; padding: 0 10px; }
+.search-icon {
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #febd69;
+    border-radius: 0 5px 5px 0;
+    color: #0f1111;
+}
+.nav-search:hover { outline: 2px solid #f90; }
+.nav-language { display: flex; align-items: center; gap: 5px; height: 50px; }
+.nav-flag {
+    width: 30px;
+    height: 20px;
+    background-image: url("image.png");
+    background-size: cover;
+}
+span { font-size: 0.7rem; color: #ccc; }
+.nav-second { font-size: 0.85rem; color: white; font-weight: bold; }
+.nav-cart i { font-size: 30px; }
+.nav-cart { font-size: 0.85rem; font-weight: 700; }
+.pannel {
+    height: 40px;
+    background: #222f3d;
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.pannel-op { width: 70%; font-size: 0.8rem; }
+.pannel-op p { display: inline; margin-left: 15px; }
+.pannel-deals { font-size: 0.87rem; font-weight: 700; }
+.section {
+    background-image: url("hero_image.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+.message {
+    background: whitesmoke;
+    color: #0f1111;
+    height: 40px;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    margin-bottom: 25px;
+}
+.message a { color: #007185; }
+.shop-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background: #e2e7e6;
+}
+.box {
+    height: 400px;
+    width: 23%;
+    background: white;
+    padding: 20px 0 15px;
+    margin-top: 15px;
+}
+.box-content { margin: 0 1rem; }
+.box-img {
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    margin: 1rem 0;
+}
+.box-content p { color: #007185; }
+footer { margin-top: 15px; }
+.foot-pannel1 {
+    background: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+}
+.foot-pannel2 {
+    background: #222f3d;
+    color: white;
+    min-height: 300px;
+    display: flex;
+    justify-content: space-evenly;
+}
+ul { margin-top: 25px; list-style: none; }
+ul p { font-weight: 600; }
+ul a { display: block; font-size: 0.85rem; margin-top: 15px; color: #ddd; }
+.foot-pannel3 {
+    background: #222f3d;
+    color: white;
+    border-top: 0.5px solid #ccc;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.foot-pannel4 { background: #0f1111; color: white; height: 70px; }
+.pages { font-size: 0.7rem; text-align: center; padding-top: 25px; }
+.copyright { font-size: 0.7rem; text-align: center; padding-top: 5px; }
+@media (max-width: 900px) {
+    .nav-address, .nav-language, .nav-return { display: none; }
+    .nav-search { width: 50%; }
+    .box { width: 45%; }
+    .pannel-deals { display: none; }
+}
+@media (max-width: 600px) {
+    .navbar { height: auto; min-height: 60px; flex-wrap: wrap; padding: 5px; }
+    .nav-search { order: 10; width: 100%; margin: 5px 0; }
+    .nav-singin, .nav-cart { display: none; }
+    .box { width: 90%; }
+    .foot-pannel2 { flex-direction: column; height: auto; padding: 20px 10%; }
+}
